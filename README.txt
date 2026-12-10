@@ -1,0 +1,3 @@
+Muza Radio Player 1.0 – projekt Android.
+Wgraj zawartość ZIP do głównego katalogu repozytorium GitHub, razem z ukrytym .github/workflows/build.yml. Actions > Build APK > Run workflow. Pobierz artefakt APK po udanej kompilacji. Projekt nie był kompilowany ani testowany na urządzeniu.
+MP3: wybierz katalog, pliki bez podkatalogów, kolejność alfabetyczna. Repeat powtarza bieżący plik raz. Radio: NEXT przełącza stacje w bieżącej grupie. W ustawieniach Androida ustaw baterię aplikacji na Bez ograniczeń, jeśli system przerywa odtwarzanie. Audio focus Androida odpowiada za przerwy i wznowienia; zachowanie zależy od telefonu.
